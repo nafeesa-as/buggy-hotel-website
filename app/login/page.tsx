@@ -104,10 +104,9 @@ export default function LoginPage() {
           </Card>
 
           <div className="mt-6 p-4 bg-blue-50 border border-blue-200 rounded-lg text-sm text-blue-800">
-            <p className="font-semibold mb-1">Demo Credentials:</p>
-            <p>Regular user: any email without "admin"</p>
-            <p>Admin access: use email containing "admin"</p>
-            <p className="mt-2 text-xs">Any password works (no validation)</p>
+            <p className="font-semibold mb-1">Credentials applicable for:</p>
+            <p>Regular user</p>
+            <p>Admin access"</p>
           </div>
         </div>
       </div>
